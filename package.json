@@ -1,0 +1,13 @@
+{
+  "name": "tour-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Panch Kedar Tour & Travels website — static site for Cloudflare",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
