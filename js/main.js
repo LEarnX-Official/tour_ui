@@ -359,7 +359,7 @@
   $("#contactList").innerHTML = `
     <li>${icon("i-phone")}<div><small>Call / WhatsApp</small><a href="tel:${tel}">${S.phone}</a></div></li>
     <li>${icon("i-mail")}<div><small>Email</small><a href="mailto:${S.email}">${S.email}</a></div></li>
-    <li>${icon("i-pin")}<div><small>Registered office</small><span>${S.address.join(", ")}</span></div></li>`;
+    <li>${icon("i-pin")}<div><small>Office</small><span>${S.address.join(", ")}</span></div></li>`;
   $("#socials").innerHTML = `
     <a href="${S.facebook}" target="_blank" rel="noopener" aria-label="Facebook">${icon("i-fb")}<span>Panch Kedar Tour and Travels</span></a>
     <a href="${S.instagram}" target="_blank" rel="noopener" aria-label="Instagram">${icon("i-ig")}<span>@panchkedartravels</span></a>

@@ -9,13 +9,12 @@ window.SITE = {
   tagline: "Beyond Roads. Beyond Ordinary.",
 
   /* ---------- Contact ---------- */
-  phone: "+91 92665 50091",          // shown on the site (from MSME certificate)
-  whatsapp: "919266550091",          // digits only, with 91 country code
+  phone: "+91 85959 25895",          // shown on the site (call link)
+  whatsapp: "918595925895",          // digits only, with 91 country code
   email: "info@panchkedartravels.com", // >>> FILL IN <<<
   address: [
-    "Plot No. 164/1-A, First Floor, Raj Guru Marg",
-    "Near Holy Convent School, Vikas Nagar",
-    "New Delhi – 110059"
+    "41, Site 1, Vikaspuri",
+    "New Delhi – 110018"
   ],
   facebook: "https://www.facebook.com/search/top?q=Panch%20Kedar%20Tour%20and%20Travels", // replace with page URL
   instagram: "https://www.instagram.com/panchkedartravels/",
