@@ -297,8 +297,11 @@
   /* ---------------- Payment ---------------- */
   const pay = S.payment, qrBox = $("#qrBox");
   const upiLink = pay.upiId ? `upi://pay?pa=${encodeURIComponent(pay.upiId)}&pn=${encodeURIComponent(pay.payeeName)}&cu=INR` : "";
-  $("#upiText").textContent = pay.upiId || "UPI ID coming soon";
-  if (!pay.upiId) $(".qr__upi .copy").hidden = true;
+  const qrReady = !!(pay.upiId || pay.qrImage);
+  $("#upiText").textContent = pay.upiId;
+  if (!pay.upiId) $(".qr__upi").hidden = true;
+  if (!qrReady) $(".qr__scan").textContent = "UPI payments coming soon";
+  if (!qrReady) $("#payment .section__sub").textContent = "Pay the advance by bank transfer (NEFT / IMPS / RTGS), then send the screenshot on WhatsApp to confirm your seat. UPI QR payments are coming soon.";
   $("#payeeCheck").textContent = pay.bank.accountName;
   $("#payApps").innerHTML = pay.apps.map(a => `<span>${a}</span>`).join("");
   if (upiLink) { const d = $("#upiDeeplink"); d.href = upiLink; d.hidden = false; }
@@ -307,7 +310,7 @@
     if (pay.qrImage) { qrBox.innerHTML = `<img src="${pay.qrImage}" alt="UPI payment QR code for ${esc(pay.payeeName)}">`; return; }
     if (!pay.upiId) {
       qrBox.classList.add("is-pending");
-      qrBox.innerHTML = `<div class="qr__pending">${icon("i-shield")}<b>Payment QR</b><span>Ask us on WhatsApp for the payment QR. Add <code>upiId</code> in js/config.js to show it here.</span></div>`;
+      qrBox.innerHTML = `<div class="qr__pending"><span class="qr__soon">Coming soon</span><b>UPI QR code</b><span>Until then, please pay by bank transfer using the HDFC account details.</span></div>`;
       return;
     }
     if (typeof qrcode !== "function") { qrBox.innerHTML = `<div class="qr__pending"><b>${esc(pay.upiId)}</b><span>Pay to this UPI ID from any app</span></div>`; return; }
@@ -318,9 +321,9 @@
 
   const b = pay.bank;
   $("#bankDl").innerHTML = [
-    ["Account name", b.accountName], ["Bank", b.bankName], ["Account number", b.accountNumber, 1],
-    ["IFSC", b.ifsc, 1], ["Branch", b.branch], ["Account type", b.accountType]
-  ].map(([k, v, c], i) => `<div><dt>${k}</dt><dd><span id="bk${i}">${esc(v)}</span>${c ? `<button class="copy" data-copy-from="bk${i}" aria-label="Copy ${k}">${icon("i-copy")}</button>` : ""}</dd></div>`).join("");
+    ["Account name", b.accountName], ["Bank", b.bankName], ["Branch", b.branch],
+    ["Account number", b.accountNumber, 1], ["IFSC code", b.ifsc, 1]
+  ].filter(([, v]) => v).map(([k, v, c], i) => `<div><dt>${k}</dt><dd><span id="bk${i}">${esc(v)}</span>${c ? `<button class="copy" data-copy-from="bk${i}" aria-label="Copy ${k}">${icon("i-copy")}</button>` : ""}</dd></div>`).join("");
 
   /* ---------------- Copy + toast ---------------- */
   const toast = $("#toast"); let tt;

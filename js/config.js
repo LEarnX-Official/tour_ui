@@ -42,17 +42,16 @@ window.SITE = {
 
   /* ---------- Payments ---------- */
   payment: {
-    upiId: "",                       // >>> FILL IN <<< e.g. "panchkedar@okicici" — a QR is generated from it
-    qrImage: "",                     // optional: "assets/payment-qr.png" (your bank/PhonePe QR) — used instead of generated QR
-    payeeName: "Panch Kedar Tour & Travels",
+    upiId: "",                       // UPI QR coming soon: add the UPI ID here and a QR is generated automatically
+    qrImage: "",                     // or put your bank's QR at "assets/payment-qr.png" and set this path
+    payeeName: "Panch Kedar Tour And Travels",
     bank: {
-      accountName: "PANCH KEDAR TOUR & TRAVELS", // >>> CHECK <<<
-      bankName: "Bank Name",                     // >>> FILL IN <<<
-      accountNumber: "000000000000",             // >>> FILL IN <<<
-      ifsc: "XXXX0000000",                       // >>> FILL IN <<<
-      branch: "Branch, New Delhi",               // >>> FILL IN <<<
-      accountType: "Current"                     // >>> CHECK <<<
+      accountName: "Panch Kedar Tour And Travels",
+      bankName: "HDFC Bank",
+      accountNumber: "50200105225555",
+      ifsc: "HDFC0007032",
+      branch: "Vikaspuri, New Delhi"
     },
-    apps: ["Google Pay", "PhonePe", "Paytm", "BHIM UPI", "NEFT / IMPS / RTGS"]
+    apps: ["NEFT", "IMPS", "RTGS", "Bank deposit"]
   }
 };

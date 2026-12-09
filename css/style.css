@@ -556,3 +556,11 @@ html.static .reveal, html.static .card, html.static .tabpanel, html.static .moda
 @media print { .m-gallery, .lightbox { display: none !important; } }
 .m-credits { font-size: .72rem; color: var(--muted); margin-top: 6px; line-height: 1.5; }
 .m-credits a { color: var(--gold-deep); text-decoration: underline; text-decoration-color: rgba(154, 107, 34, .35); }
+
+/* ---------- Payment: QR pending + 5-row bank table ---------- */
+.qr__soon { display: inline-block; font-size: .66rem !important; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #1a1205 !important; background: var(--gold-grad); padding: 4px 10px; border-radius: 99px; margin-bottom: 4px; }
+.qr__pending { max-width: 190px; text-align: center; }
+.bank__dl { gap: 1px; background: var(--line-light); }
+.bank__dl div { border: 0 !important; background: #10203f; }
+.bank__dl div:first-child { grid-column: 1 / -1; }
+.bank__dl div:first-child dd { font-size: 1.15rem; }

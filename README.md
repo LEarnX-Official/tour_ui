@@ -9,9 +9,8 @@ Open `index.html` in a browser. No build step is needed. Upload the whole `websi
 | `phone`, `whatsapp` | Every "WhatsApp" / "Enquire" button and the enquiry form send messages to this number |
 | `email` | Shown in the contact section |
 | `facebook` | Paste the real Facebook page URL |
-| `payment.upiId` | A scannable UPI QR is generated from it automatically |
+| `payment.upiId` | UPI QR shows "Coming soon" until this is set; then a scannable QR is generated automatically |
 | `payment.qrImage` (optional) | Or drop your bank or PhonePe QR at `assets/payment-qr.png` and set this path |
-| `payment.bank.*` | Account name, bank, account number, IFSC, branch |
 
 ## Content
 - **Packages:** `js/data.js` holds 14 itineraries with day-by-day plans, inclusions, exclusions, prices and notes. Set `price: null` to show "Price on request".
