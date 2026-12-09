@@ -6,5 +6,12 @@
   "assets": {
     "directory": "./",
     "not_found_handling": "404-page"
-  }
+  },
+  // Custom domains (zone panchkedartravels.com). Cloudflare creates the DNS
+  // records and SSL certificates for these automatically.
+  "routes": [
+    { "pattern": "panchkedartravels.com", "custom_domain": true },
+    { "pattern": "www.panchkedartravels.com", "custom_domain": true }
+  ],
+  "workers_dev": true
 }

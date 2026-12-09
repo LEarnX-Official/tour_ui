@@ -1,5 +1,7 @@
 # Panch Kedar Tour & Travels — website
 
+Live at **https://panchkedartravels.com** (also www.panchkedartravels.com and https://tour-ui.testrik.workers.dev).
+
 Open `index.html` in a browser. No build step is needed. Upload the whole `website/` folder to any static host (Netlify, GitHub Pages, Hostinger, etc.).
 
 ## Fill these in before going live — `js/config.js`
