@@ -9,8 +9,8 @@ window.SITE = {
   tagline: "Beyond Roads. Beyond Ordinary.",
 
   /* ---------- Contact ---------- */
-  phone: "+91 00000 00000",          // >>> FILL IN <<< shown on the site
-  whatsapp: "910000000000",          // >>> FILL IN <<< digits only, with 91 country code
+  phone: "+91 92665 50091",          // shown on the site (from MSME certificate)
+  whatsapp: "919266550091",          // digits only, with 91 country code
   email: "info@panchkedartravels.com", // >>> FILL IN <<<
   address: [
     "Plot No. 164/1-A, First Floor, Raj Guru Marg",

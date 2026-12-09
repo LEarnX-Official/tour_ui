@@ -6,7 +6,6 @@ Open `index.html` in a browser. No build step is needed. Upload the whole `websi
 
 | Setting | Why |
 |---|---|
-| `phone`, `whatsapp` | Every "WhatsApp" / "Enquire" button and the enquiry form send messages to this number |
 | `email` | Shown in the contact section |
 | `facebook` | Paste the real Facebook page URL |
 | `payment.upiId` | UPI QR shows "Coming soon" until this is set; then a scannable QR is generated automatically |
