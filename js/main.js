@@ -358,6 +358,7 @@
   const tel = S.phone.replace(/[^\d+]/g, "");
   $("#contactList").innerHTML = `
     <li>${icon("i-phone")}<div><small>Call / WhatsApp</small><a href="tel:${tel}">${S.phone}</a></div></li>
+    ${(S.morePhones || []).length ? `<li>${icon("i-phone")}<div><small>Also call</small><span>${S.morePhones.map(n => `<a href="tel:${n.replace(/[^\d+]/g, "")}">${n}</a>`).join(" · ")}</span></div></li>` : ""}
     <li>${icon("i-mail")}<div><small>Email</small><a href="mailto:${S.email}">${S.email}</a></div></li>
     <li>${icon("i-pin")}<div><small>Office</small><span>${S.address.join(", ")}</span></div></li>`;
   $("#socials").innerHTML = `

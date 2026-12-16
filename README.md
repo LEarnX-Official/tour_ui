@@ -14,7 +14,7 @@ Open `index.html` in a browser. No build step is needed. Upload the whole `websi
 | `payment.qrImage` (optional) | Or drop your bank or PhonePe QR at `assets/payment-qr.png` and set this path |
 
 ## Content
-- **Packages:** `js/data.js` holds 14 itineraries with day-by-day plans, inclusions, exclusions, prices and notes. Set `price: null` to show "Price on request".
+- **Packages:** `js/data.js` holds 18 itineraries with day-by-day plans, inclusions, exclusions, prices and notes. Set `price: null` to show "Price on request".
 - **Terms, booking steps, cancellation slabs, packing list:** `POLICIES` at the bottom of `js/data.js`.
 - **Certificates:** GST (`assets/gst-certificate.pdf`) and MSME/Udyam UDYAM-DL-11-0028700 (`assets/msme-certificate.pdf`).
 - **Photos:** `js/photos.js`. Vaishno Devi, Ujjain and Darjeeling–Gangtok use Wikimedia Commons photos; their credits show inside each itinerary and must stay. The other trips use example photos from the brochures, so replace them with your own before launch.

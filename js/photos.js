@@ -6,6 +6,10 @@
    ========================================================================= */
 window.PHOTOS = {
   "panch-kedar": ["assets/trips/panch-kedar.jpg", "assets/trips/panch-kedar-1.jpg", "assets/trips/panch-kedar-2.jpg", "assets/trips/panch-kedar-3.jpg", "assets/trips/panch-kedar-4.jpg"],
+  "kedarkantha": ["assets/trips/kedarkantha.jpg", "assets/trips/kedarkantha-1.jpg", "assets/trips/kedarkantha-2.jpg", "assets/trips/kedarkantha-3.jpg", "assets/trips/kedarkantha-4.jpg"],
+  "dayara-bugyal": ["assets/trips/dayara-bugyal.jpg", "assets/trips/dayara-bugyal-1.jpg", "assets/trips/dayara-bugyal-2.jpg", "assets/trips/dayara-bugyal-3.jpg", "assets/trips/dayara-bugyal-4.jpg"],
+  "ayodhya": ["assets/trips/ayodhya.jpg", "assets/trips/ayodhya-1.jpg", "assets/trips/ayodhya-2.jpg", "assets/trips/ayodhya-3.jpg"],
+  "kashi-prayag-ayodhya": ["assets/trips/kashi-prayag-ayodhya.jpg", "assets/trips/kashi-prayag-ayodhya-1.jpg", "assets/trips/kashi-prayag-ayodhya-2.jpg", "assets/trips/kashi-prayag-ayodhya-3.jpg", "assets/trips/kashi-prayag-ayodhya-4.jpg"],
   "char-dham": ["assets/trips/char-dham.jpg", "assets/trips/char-dham-1.jpg", "assets/trips/char-dham-2.jpg", "assets/trips/char-dham-3.jpg"],
   "amarnath-kashmir": ["assets/trips/amarnath-kashmir.jpg", "assets/trips/amarnath-kashmir-1.jpg", "assets/trips/amarnath-kashmir-2.jpg", "assets/trips/amarnath-kashmir-3.jpg"],
   "kashmir-group": ["assets/trips/kashmir-group.jpg", "assets/trips/kashmir-group-1.jpg", "assets/trips/kashmir-group-2.jpg", "assets/trips/kashmir-group-3.jpg", "assets/trips/kashmir-group-4.jpg"],

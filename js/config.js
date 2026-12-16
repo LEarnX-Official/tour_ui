@@ -10,8 +10,9 @@ window.SITE = {
 
   /* ---------- Contact ---------- */
   phone: "+91 85959 25895",          // shown on the site (call link)
+  morePhones: ["+91 85958 92300", "+91 99581 05519"], // extra call numbers (from the itinerary PDFs)
   whatsapp: "918595925895",          // digits only, with 91 country code
-  email: "info@panchkedartravels.com", // >>> FILL IN <<<
+  email: "panchkedartravel@gmail.com", // as printed on the itinerary PDFs
   address: [
     "41, Site 1, Vikaspuri",
     "New Delhi – 110018"

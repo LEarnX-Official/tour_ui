@@ -44,6 +44,71 @@ window.PACKAGES = [
 
   /* ------------------------------------------------------------------ */
   {
+    id: "kedarkantha",
+    title: "Kedarkantha Winter Trek",
+    subtitle: "Snow summit trek in the Garhwal Himalayas",
+    cats: ["trek", "adventure"],
+    region: "Uttarakhand",
+    duration: "5N / 6D",
+    route: "Dehradun → Sankri → Juda Ka Talab → Kedarkantha Base Camp → Kedarkantha Summit → Hargaon → Sankri → Dehradun",
+    price: 6999,
+    art: "trek",
+    facts: {
+      "Best season": "December – April (winter snow)",
+      "Summit": "About 3,800 m",
+      "Trek days": "4 days on foot",
+      "Stay": "2 village nights + 3 camp nights",
+      "Difficulty": "Easy to Moderate",
+      "Pickup": "Dehradun (Delhi option available)"
+    },
+    highlights: ["Kedarkantha summit sunrise", "Frozen Juda Ka Talab lake", "Snow camping under the stars", "Sankri village stay"],
+    days: [
+      { t: "Dehradun to Sankri", m: "Mountain drive · 8–10 hrs with breaks", p: ["Early pickup in Dehradun; drive into Uttarkashi district with breakfast and lunch stops", "Travel through Purola and Mori, with glimpses of the Tons River", "Meet the trek leader for a route briefing and gear check", "Overnight in a guesthouse / homestay in Sankri"] },
+      { t: "Sankri to Juda Ka Talab", m: "Uphill trek · about 4 km · 3–5 hrs", p: ["Climb through pine and oak woodland at an easy pace", "Pause at the forest lake for photos (stay off the ice if it is frozen)", "Overnight in tents near Juda Ka Talab"] },
+      { t: "Juda Ka Talab to Kedarkantha Base Camp", m: "Uphill trek · about 4 km · 2–4 hrs", p: ["Trail through fir forest onto open slopes with views of the summit ridge", "Afternoon rest; report any headache, nausea or dizziness to the trek leader", "Summit briefing: forecast, start time and turnaround plan", "Overnight in tents at base camp"] },
+      { t: "Summit day — Base Camp to Kedarkantha to Hargaon", m: "Longest day · 10–12 km · 7–9 hrs", p: ["Pre-dawn start by headlamp if the leader clears the route", "Steep final climb to about 3,800 m for a panorama of Himalayan peaks", "Return to base camp, then descend to camp in the Hargaon area", "The summit is weather-dependent; the leader may turn the group back for safety"] },
+      { t: "Hargaon to Sankri", m: "Downhill trek · 4–6 km · 3–4 hrs", p: ["Break camp and carry all litter back to the village", "Forest descent to Sankri, taking care on icy shaded stretches", "Evening village walk; overnight in a guesthouse / homestay"] },
+      { t: "Sankri to Dehradun", m: "Mountain drive · 8–10 hrs with breaks", p: ["Early checkout and drive back via Mori and Purola", "Evening drop in Dehradun — plan onward travel for the next day"] }
+    ],
+    priceTable: [["Dehradun to Dehradun", 6999], ["Delhi to Delhi", 8999]],
+    inc: ["Return road transfers Dehradun – Sankri – Dehradun", "2 nights guesthouse / homestay in Sankri", "3 nights in tents on the trail", "Meals from dinner on Day 1 to breakfast on Day 6", "Sleeping bag and mat for camp nights", "Trek leader and local support team", "Forest permits", "Group first-aid kit"],
+    exc: ["GST @ 5%", "Travel to and from Dehradun (unless the Delhi package is booked)", "Meals during the road transfers", "Personal gear and rentals", "Porter charges for personal bags", "Travel insurance, medical treatment and evacuation", "Extra stay or transport if weather delays the trip"],
+    notes: ["Arrive in Dehradun the evening before Day 1 — pickup is early in the morning.", "Snowfall and summit access are not guaranteed. Always follow the trek leader's decisions.", "Ask which snow grips, gaiters and sleeping gear are supplied for your departure before hiring equipment."]
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    id: "dayara-bugyal",
+    title: "Dayara Bugyal Trek",
+    subtitle: "Snowy alpine meadows above the Bhagirathi valley",
+    cats: ["trek", "adventure"],
+    region: "Uttarakhand",
+    duration: "3N / 4D",
+    route: "Dehradun → Raithal → Gui Camp → Dayara Bugyal → Gui Camp → Raithal → Dehradun",
+    price: null,
+    art: "trek",
+    facts: {
+      "Best season": "December – April (winter snow)",
+      "Trek distance": "About 19 km on foot",
+      "Max altitude": "About 3,700 m",
+      "Stay": "1 village night + 2 camp nights",
+      "Difficulty": "Easy to Moderate",
+      "Pickup": "Dehradun"
+    },
+    highlights: ["Vast snow-covered meadows", "Bandarpoonch & Gangotri peak views", "Oak & rhododendron forest", "Raithal village stay"],
+    days: [
+      { t: "Dehradun to Raithal", m: "About 185 km · 8–9 hrs with breaks", p: ["Early pickup in Dehradun; drive to Uttarkashi with breakfast and lunch stops", "Follow the Bhagirathi valley to Raithal; short walk past terraced fields and wooden homes", "Trek briefing, weather check and gear fitting", "Overnight in a homestay / guesthouse in Raithal"] },
+      { t: "Raithal to Gui Camp", m: "Uphill trek · about 4.5 km · 4–5 hrs", p: ["Climb through oak and rhododendron forest", "Glimpses of snowy peaks through the trees", "Camp briefing for the meadow day; overnight in tents at Gui"] },
+      { t: "Gui – Dayara Bugyal – Gui", m: "Longest day · about 10 km round trip · around 8 hrs", p: ["Early start with a daypack as the forest opens onto rolling alpine meadows", "On clear days, views of Bandarpoonch and the Gangotri peaks", "The leader picks the turnaround point based on snow, visibility and pace", "Return to Gui for a warm meal; second night in tents"] },
+      { t: "Gui to Raithal to Dehradun", m: "Descent 4.5 km · 3–4 hrs, then 8–9 hrs by road", p: ["Early breakfast, break camp and carry all litter down", "Forest descent to Raithal; return rental gear and meet the driver", "Drive back via Uttarkashi; late-evening drop in Dehradun"] }
+    ],
+    inc: ["Return road transfers Dehradun – Raithal – Dehradun", "1 night homestay / guesthouse in Raithal", "2 nights in tents at Gui", "Meals from dinner on Day 1 to breakfast on Day 4", "Sleeping bag and mat for camp nights", "Trek leader and local support team", "Forest permits", "Group first-aid kit"],
+    exc: ["GST @ 5%", "Travel to and from Dehradun", "Meals during the road transfers", "Personal gear and rentals", "Porter charges for personal bags", "Travel insurance, medical treatment and evacuation", "Extra stay or transport if weather delays the trip"],
+    notes: ["Reach Dehradun the evening before pickup for a relaxed start, and book onward travel for the day after the trek.", "Snowfall and access to the upper meadows are not guaranteed. Always follow the trek leader's decisions.", "Ask which snow grips, gaiters and sleeping gear are supplied for your departure before hiring equipment."]
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
     id: "char-dham",
     featured: true,
     title: "Char Dham Yatra by Road",
@@ -343,6 +408,66 @@ window.PACKAGES = [
     inc: ["Tempo Traveller Delhi – Rishikesh – Haridwar – Delhi", "Camp / hotel stay", "Rafting (16 km)", "Ropeway tickets for Mansa & Chandi Devi", "Meals as per plan"],
     exc: ["Bungee jumping, zipline and other activities", "Personal shopping and expenses", "GST as applicable"],
     notes: ["Pre-book rafting and ropeway on holiday weekends.", "Carry ID, medicines, towel, power bank and a raincoat in monsoon."]
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    id: "ayodhya",
+    title: "Ayodhya Dham Darshan",
+    subtitle: "Ram Lalla darshan and evenings by the Saryu",
+    cats: ["pilgrimage", "weekend"],
+    region: "Uttar Pradesh",
+    duration: "2N / 3D",
+    route: "Ayodhya Airport / Station → Ram Ki Paidi → Ram Mandir → Hanuman Garhi → Kanak Bhawan → Guptar Ghat → Ayodhya Airport / Station",
+    price: null,
+    art: "temple",
+    facts: {
+      "Pickup / Drop": "Ayodhya Airport, Ayodhya Dham Jn or Ayodhya Cantt",
+      "Stay": "2 nights hotel in Ayodhya",
+      "Meals": "2 breakfasts + 2 dinners (veg)",
+      "Difficulty": "Easy (steps at Hanuman Garhi)"
+    },
+    highlights: ["Shri Ram Janmabhoomi Mandir", "Saryu Aarti at Naya Ghat", "Hanuman Garhi", "Kanak Bhawan & Dashrath Mahal"],
+    days: [
+      { t: "Arrival · Ram Ki Paidi & Saryu Aarti", m: "Arrive by early afternoon", p: ["Pickup at Ayodhya Airport, Ayodhya Dham Junction or Ayodhya Cantt; hotel check-in", "Walk the ghats of Ram Ki Paidi and visit Nageshwarnath Temple, linked by tradition to Kush, son of Lord Rama", "Saryu Aarti at Naya Ghat — arrive before dusk for a good viewing spot", "Dinner and overnight in Ayodhya"] },
+      { t: "Ram Lalla Darshan & old-city temples", m: "Keep the morning free for darshan", p: ["Early climb up the steps to Hanuman Garhi", "Ram Lalla darshan at Shri Ram Janmabhoomi Mandir — allow time for security checks and the queue", "Afternoon: Dashrath Mahal and Kanak Bhawan when the temples reopen", "Prasad and souvenir shopping in the lanes; dinner and overnight"] },
+      { t: "Guptar Ghat · Departure", m: "Afternoon departure recommended", p: ["Breakfast and checkout", "Quiet morning walk at Guptar Ghat on the Saryu, if time permits", "Drop at the agreed Ayodhya station or airport"] }
+    ],
+    inc: ["Pickup and drop at Ayodhya airport or railway station", "2 nights hotel stay in Ayodhya", "2 vegetarian breakfasts and 2 vegetarian dinners", "Vehicle for scheduled sightseeing up to permitted drop points"],
+    exc: ["GST @ 5%", "Travel to and from Ayodhya", "Lunches and snacks", "Offerings, donations and special pujas", "Local e-rickshaws and guides", "Special / VIP darshan passes and reserved aarti seating", "Early check-in, late checkout and extra nights", "Personal purchases"],
+    notes: ["Temple authorities set entry rules and timings; the plan allows for general darshan.", "Phones, bags and footwear must be deposited before entering Ram Mandir — travel light.", "Ayodhya Dham Junction and Ayodhya Cantt are different stations; check the name on your ticket.", "Tell us about any mobility needs before booking — there are steps at Hanuman Garhi and walks from vehicle drop points."]
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    id: "kashi-prayag-ayodhya",
+    title: "Varanasi, Prayagraj & Ayodhya",
+    subtitle: "Kashi Vishwanath, Triveni Sangam and Ram Lalla darshan",
+    cats: ["pilgrimage"],
+    region: "Uttar Pradesh",
+    duration: "5N / 6D",
+    route: "Varanasi (2N) → Prayagraj (1N) → Ayodhya (2N)",
+    price: null,
+    art: "temple",
+    facts: {
+      "Pickup": "Varanasi airport / railway station",
+      "Drop": "Ayodhya airport / railway station",
+      "Stay": "5 hotel nights",
+      "Meals": "5 breakfasts + 5 dinners (veg)",
+      "Difficulty": "Easy"
+    },
+    highlights: ["Ganga Aarti at Dashashwamedh Ghat", "Kashi Vishwanath Jyotirlinga", "Triveni Sangam boat ride", "Ram Lalla darshan in Ayodhya"],
+    days: [
+      { t: "Arrival in Varanasi · Ganga Aarti", m: "Arrive by early afternoon", p: ["Pickup at Varanasi airport or railway station; hotel check-in", "Walk through the old-city lanes to Dashashwamedh Ghat", "Evening Ganga Aarti; dinner and overnight in Varanasi"] },
+      { t: "Kashi Vishwanath & Sarnath", m: "Optional sunrise boat ride", p: ["Optional sunrise boat ride along the ghats", "Jyotirlinga darshan at Shri Kashi Vishwanath Temple and Annapurna Temple", "Afternoon at Sarnath — Dhamek Stupa and ancient monastery ruins", "Dinner and overnight in Varanasi"] },
+      { t: "Varanasi to Prayagraj · Triveni Sangam", m: "About 125 km · 3–4 hrs", p: ["Checkout and drive to Prayagraj", "Prayers at Triveni Sangam, the meeting of the Ganga, Yamuna and Saraswati; boat to the confluence if conditions permit", "Bade Hanuman Mandir with its reclining Hanuman", "Dinner and overnight in Prayagraj"] },
+      { t: "Prayagraj to Ayodhya · Saryu Aarti", m: "About 165 km · 4–5 hrs", p: ["Drive to Ayodhya and check in", "Ram Ki Paidi ghats and Nageshwarnath Temple", "Saryu Aarti at Naya Ghat; dinner and overnight in Ayodhya"] },
+      { t: "Ram Mandir & Hanuman Garhi", m: "Keep the morning flexible for queues", p: ["Climb to Hanuman Garhi for darshan", "Ram Lalla darshan at Shri Ram Janmabhoomi Mandir", "Afternoon: Dashrath Mahal and Kanak Bhawan; prasad shopping in the lanes", "Dinner and overnight in Ayodhya"] },
+      { t: "Guptar Ghat · Departure", m: "Afternoon departure recommended", p: ["Breakfast and checkout", "Optional quiet walk at Guptar Ghat on the Saryu", "Drop at Ayodhya Airport, Ayodhya Dham Junction or Ayodhya Cantt"] }
+    ],
+    inc: ["Varanasi pickup and final drop in Ayodhya", "Road transfers Varanasi – Prayagraj – Ayodhya", "5 hotel nights: 2 in Varanasi, 1 in Prayagraj, 2 in Ayodhya", "5 vegetarian breakfasts and 5 vegetarian dinners", "Vehicle for scheduled sightseeing up to permitted drop points"],
+    exc: ["GST @ 5%", "Travel to Varanasi and onward from Ayodhya", "Lunches and snacks", "Boat rides and entry tickets", "Local e-rickshaws and guides", "Offerings, special pujas and VIP darshan passes", "Early check-in and late checkout", "Personal purchases"],
+    notes: ["Temple authorities set entry rules and timings; the plan allows for general darshan.", "Phones and bags are not allowed inside Kashi Vishwanath and Ram Mandir — follow staff instructions.", "Agree boat fares before boarding and always wear a life jacket.", "Festivals, road closures and queues may change the order of visits."]
   },
 
   /* ------------------------------------------------------------------ */
